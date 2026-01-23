@@ -8,6 +8,9 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
+    "author": "Umair Nazeer",
+    "description": "Engineer Ki Diary - reflections, engineering, psychology and tech"
+
   },
   "dependencies": {
     "framer-motion": "^12.27.5",
